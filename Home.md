@@ -45,6 +45,6 @@ Above each table has more fields, short version was made for simplicity. Below e
 ## building/view
 * Every apartment is drawn as blue rectangles containing info about area (S), apartment number (#), room amount (green circle) and total price.
 * Select one or several rectangles by clicking it, the side menu will appear:\
-**Планировка** - assign a plan;\
-**Резерв** - reservation (not for sale);\
+**Планировка** - assign a plan (`apartment.plan_id);\
+**Резерв** - reservation (not for sale), (`apartment.status`=2);\
 **Корректировка цен** - value that will be added to total price, if negative value is given it will be reduced from total price. Final price is saved in `apartment.dollar_price` and `apartment.som_price`
