@@ -13,21 +13,35 @@ Below is a relation of main tables:
 
 Above each table has more fields, short version was made for simplicity. Below explanation is given for some fields of tables.
 
-## User 
+### User 
 * `company_id` is it really needed?
 * `parent_id` if user's role is **owner** then he can add **managers**, so **manager** user's `parent_id` would be **owner** user's `id` that added him
-* d
 
-## Object
+### Object
 * `base_dollar_price`, `base_som_price` base price for square meter in this object.
 * `city` city_id (0 - Bishkek, 1 - Osh) constants from `Object` model
 * `due_quarter` (1-4), `due_year` quarter and year of object finish
 
-## Building
+### Building
 * `title` title of building like 'Блок-Б'
 * `address` each build of an object might have different addresses like Chuy 12, Chuy 12b, Chuy 12/3 etc. So address field is given here and not in `object` table
 * `stores_amount` amount of stores (floors) in the building
 
-## Entry (Подъезд)
+### Entry (Подъезд)
 * `apartment_amount` amount of apartments in each floor (was intended in each entry, but code was given in each floor)
 * `number` entry number, will become Подъезд#
+
+### Apartment
+* `status` constant value from `Apartment` model (null - default, 0 - returned or default, 1 - booked, 2 - reserved, 3 - sold)
+* `dollar_price`, `som_price` if apt has a custom price it will be given here (total price)
+* room count will not be given here, it will be on `plan` table
+
+### Plan
+* `area` total area in sqr m
+* `rooms` title of rooms and their areas in json format
+* `room_count` number of rooms per plan
+* `owner_id`, `company_id` not sure if both of them needed, maybe one of them can be dropped
+
+## building/view
+* Every apartment is drawn as blue rectangles containing info about area (S), apartment number (#), room amount (green circle) and total price.
+* Select one or several rectangles by clicking, the side menu will appear: **Планировка** - assign a plan; **Резерв** - reservation (not for sale); **Корректировка цен** - value that will be added to total price, if negative value is given it will be reduced from total price. Final price is saved in `apartment.dollar_price` and `apartment.som_price`
