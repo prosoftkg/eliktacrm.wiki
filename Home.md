@@ -6,8 +6,27 @@ CRM для строительных компаний.
 4. К объекту добавляет строение
 5. К строению добавляет подъезды
 
+Below is a relation of main tables:
+![Object tables](https://i.ibb.co/c69cvPh/Screen-Shot-2021-03-04-at-12-26-17.png)
+[Source](https://dbdiagram.io/d/60407319fcdcb6230b22817d)
+
+Above each table has more fields, short version was made for simplicity. Below explanation is given for some fields of tables.
+
 ## User 
-### table
 * `company_id` is it really needed?
 * `parent_id` if user's role is **owner** then he can add **managers**, so **manager** user's `parent_id` would be **owner** user's `id` that added him
 * d
+
+## Object
+* `base_dollar_price`, `base_som_price` base price for square meter in this object.
+* `city` city_id (0 - Bishkek, 1 - Osh) constants from `Object` model
+* `due_quarter` (1-4), `due_year` quarter and year of object finish
+
+## Building
+* `title` title of building like 'Блок-Б'
+* `address` each build of an object might have different addresses like Chuy 12, Chuy 12b, Chuy 12/3 etc. So address field is given here and not in `object` table
+* `stores_amount` amount of stores (floors) in the building
+
+## Entry (Подъезд)
+* `apartment_amount` amount of apartments in each floor (was intended in each entry, but code was given in each floor)
+* `number` entry number, will become Подъезд#
