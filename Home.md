@@ -48,3 +48,7 @@ Above each table has more fields, short version was made for simplicity. Below e
 **Планировка** - assign a plan (`apartment.plan_id`);\
 **Резерв** - reservation (not for sale), (`apartment.status`=2);\
 **Корректировка цен** - value that will be added to total price, if negative value is given it will be reduced from total price. Final price is saved in `apartment.dollar_price` and `apartment.som_price`
+
+## Adding apartment
+Go to Объекты (object/own) -> select an object -> select a building -> building/view opens -> добавить подъезд (entry/create)\
+In the `Entry.afterSave` apartment is inserted
