@@ -30,4 +30,6 @@ link: `crm.prosoft.kg/api/apartment/detail?id=`
 ## filter
 params:
 * `city_id` 0 = bishkek, 1 = osh
-* 
+* `rooms` room number, use comma for multi select (rooms=1,2)
+* `area_min`, `area_max`
+*
