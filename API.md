@@ -32,4 +32,4 @@ params:
 * `city_id` 0 = bishkek, 1 = osh
 * `rooms` room number, use comma for multi select (rooms=1,2)
 * `area_min`, `area_max`
-*
+* `price_min`, `price_max` int usd, `price_per_sq` = 1 means search per square meter, `price_per_sq` = 0 or no `price_per_sq` means search for total price
