@@ -18,6 +18,7 @@ fields:
 * `company` _string_ name of construction company
 * `pay_months` _int_ number of month you can pay (рассрочка)
 * `images` _list_ of strings of images, relative url
+* `comfort_class` int, <a id='yoba'>`[0 => 'Эконом', 10 => 'Комфорт', 20 => 'Комфорт+', 30 => 'Бизнес', 40 => 'Премиум']`</a>
 
 ## view 
 link: `crm.prosoft.kg/api/apartment/detail?id=`
@@ -33,3 +34,5 @@ params:
 * `rooms` room number, can use comma for multi select (ex: rooms=1,2)
 * `area_min`, `area_max` int
 * `price_min`, `price_max` int usd, `price_per_sq` = 1 means search per square meter, `price_per_sq` = 0 or no `price_per_sq` means search for total price. `price_max` with `price_per_sq`=1 ignores `base_dollar_price_custom` in `apartment` table
+* `floor` floor number, can use comma for multi select (ex: floor=1,2)
+* `comfort_class` comfort_class number, can use comma for multi select (ex: comfort_class=0,10) look up for indexes [asd](#yoba)
