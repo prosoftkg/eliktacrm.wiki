@@ -20,12 +20,13 @@ Above each table has more fields, short version was made for simplicity. Below e
 ### Object
 * `base_dollar_price`, `base_som_price` base price for square meter in this object.
 * `city` city_id (0 - Bishkek, 1 - Osh) constants from `Object` model
-* `due_quarter` (1-4), `due_year` quarter and year of object finish
 
 ### Building
 * `title` title of building like 'Блок-Б'
 * `address` each build of an object might have different addresses like Chuy 12, Chuy 12b, Chuy 12/3 etc. So address field is given here and not in `object` table
 * `stores_amount` amount of stores (floors) in the building
+* `due_quarter` (1-4), `due_year` quarter and year of building finish
+* `is_ready` build is finished and clients can start living (сдан в эксплуатацию)
 
 ### Entry (Подъезд)
 * `apartment_amount` amount of apartments in each floor (was intended in each entry, but code was given in each floor)
