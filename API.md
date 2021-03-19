@@ -31,8 +31,10 @@ link: `crm.prosoft.kg/api/apartment/detail?id=`
 ## filter
 params:
 * `city_id` 0 = bishkek, 1 = osh
-* `rooms` room number, can use comma for multi select (ex: rooms=1,2)
+* `room_count` room number, can use comma for multi select (ex: room_count=1,2)
 * `area_min`, `area_max` int
 * `price_min`, `price_max` int usd, `price_per_sq` = 1 means search per square meter, `price_per_sq` = 0 or no `price_per_sq` means search for total price. `price_max` with `price_per_sq`=1 ignores `base_dollar_price_custom` in `apartment` table
 * `floor` floor number, can use comma for multi select (ex: floor=1,2)
-* `comfort_class` comfort_class number, can use comma for multi select (ex: comfort_class=0,10) look up for indexes [asd](#yoba)
+* `comfort_class` comfort_class number, can use comma for multi select (ex: comfort_class=0,10) [look up](#yoba) for indexes 
+* `due_year` can use comma for multi select (ex: due_year=1,2021,2022) due_year=1 is **Сдан**
+* `company_id` id of company, can use comma for multi select (ex: company_id=1,2). List of companies can be accessed on `crm.prosoft.kg/api/apartment/companies`
