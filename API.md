@@ -38,3 +38,7 @@ params:
 * `comfort_class` comfort_class number, can use comma for multi select (ex: comfort_class=0,10) [look up](#yoba) for indexes 
 * `due_year` can use comma for multi select (ex: due_year=1,2021,2022) due_year=1 is **Сдан**
 * `company_id` id of company, can use comma for multi select (ex: company_id=1,2). List of companies can be accessed on `crm.prosoft.kg/api/apartment/companies`
+
+count: `crm.prosoft.kg/api/apartment/filter-count` (params like above)
+companies:`crm.prosoft.kg/api/apartment/companies`
+objects:`crm.prosoft.kg/api/apartment/objects`
