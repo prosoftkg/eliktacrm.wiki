@@ -46,12 +46,12 @@ objects:`crm.prosoft.kg/api/apartment/objects`
 
 # User
 Get firebase id from phone auth and send to below link with phone number\
-link: crm.prosoft.kg/api/page/auth\
-`post` fileds: `firebase_id` string, `phone` string (+996...)\
+post: crm.prosoft.kg/api/page/auth\
+body: `firebase_id` string, `phone` string (+996...)\
 response: `id` int user id, `auth_key` string
 
 **Edit name**\
-link: crm.prosoft.kg/api/page/edit  `post`, auth_key is needed in header
+post: crm.prosoft.kg/api/page/edit, auth_key is needed in header\
 body: name  
 return: true or false  
 
