@@ -21,7 +21,7 @@ fields:
 * `comfort_class` int, <a id='yoba'>`[0 => 'Эконом', 10 => 'Комфорт', 20 => 'Комфорт+', 30 => 'Бизнес', 40 => 'Премиум']`</a>
 
 ## view 
-link: `crm.prosoft.kg/api/apartment/detail?id=`
+get: `crm.prosoft.kg/api/apartment/detail?id=`
 * `id` _int_
 * `object_description` _string_ description with html tags
 * `company_info` _string_ description with html tags
@@ -46,13 +46,13 @@ objects:`crm.prosoft.kg/api/apartment/objects`
 
 # User
 Get firebase id from phone auth and send to below link with phone number\
-post: crm.prosoft.kg/api/page/auth\
+post: crm.prosoft.kg/api/page/auth, auth_key is needed in header\
 body: `firebase_id` string, `phone` string (+996...)\
-response: `id` int user id, `auth_key` string
+returns: `id` int (user id), `auth_key` string
 
 **Edit name**\
 post: crm.prosoft.kg/api/page/edit, auth_key is needed in header\
 body: name  
-return: true or false  
+returns: true or false  
 
 
