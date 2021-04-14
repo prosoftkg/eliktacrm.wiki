@@ -44,7 +44,7 @@ count: `crm.prosoft.kg/api/apartment/filter-count` (params like above)\
 companies:`crm.prosoft.kg/api/apartment/companies`\
 objects:`crm.prosoft.kg/api/apartment/objects`
 
-## Favorites
+## favorites
 post: crm.prosoft.kg/api/apartment/fav, auth_key is needed in header\
 body: apartment_id  
 returns: 1 or 0 (1 for saved, 0 for deleted) 
