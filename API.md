@@ -50,7 +50,7 @@ body: apartment_id
 returns: 1 or 0 (1 for saved, 0 for deleted) 
 
 get: `crm.prosoft.kg/api/apartment/favs`, auth_key is needed in header\
-returns: List<Map<String,String>> (id, user_id, apartment_id)
+returns: list of apartments (lika in apartments/index above)
 
 # User
 Get firebase id from phone auth and send to below link with phone number\
