@@ -54,7 +54,7 @@ returns: List<Map<String,String>> (id, user_id, apartment_id)
 
 # User
 Get firebase id from phone auth and send to below link with phone number\
-post: `crm.prosoft.kg/api/page/auth`, auth_key is needed in header\
+post: `crm.prosoft.kg/api/page/auth`\
 body: `firebase_id` string, `phone` string (+996...)\
 returns: `id` int (user id), `auth_key` string
 
