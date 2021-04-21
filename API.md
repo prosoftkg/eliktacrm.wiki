@@ -52,6 +52,15 @@ returns: 1 or 0 (1 for saved, 0 for deleted)
 get: `crm.prosoft.kg/api/apartment/favs`, auth_key is needed in header\
 returns: list of apartments (lika in apartments/index above)
 
+*Subscription*   
+post: `crm.prosoft.kg/api/apartment/fav`, auth_key is needed in header\
+body: url,title  
+returns: id 
+
+post: `crm.prosoft.kg/api/apartment/delete-fav`, auth_key is needed in header\
+body: id  
+returns: 1 or null 
+
 # User
 Get firebase id from phone auth and send to below link with phone number\
 post: `crm.prosoft.kg/api/page/auth`\
