@@ -4,6 +4,7 @@ link: `crm.prosoft.kg/api/apartments`
 
 fields:
 * `id` _int_
+* `user_id` _int_
 * `dollar_price` _int_ price for whole apartment is usd
 * `som_price` _int_ price for whole apartment is kgs
 * `floor` _int_ number of floor
