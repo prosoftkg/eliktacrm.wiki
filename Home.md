@@ -11,8 +11,6 @@ Below is a relation of main tables:
 ![Object tables](https://i.ibb.co/c69cvPh/Screen-Shot-2021-03-04-at-12-26-17.png)
 [Source](https://dbdiagram.io/d/60407319fcdcb6230b22817d)
 
-<iframe width="560" height="315" src='https://dbdiagram.io/embed/60407319fcdcb6230b22817d'> </iframe>
-
 Above each table has more fields, short version was made for simplicity. Below explanation is given for some fields of tables.
 
 ### User 
